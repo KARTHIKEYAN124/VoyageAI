@@ -1,14 +1,16 @@
 [build]
-  command = "npm install -g pnpm && pnpm install && pnpm -F @roamai/web build"
+  # Runs pnpm through Corepack (bundled with Node 22) because not every build
+  # environment has pnpm on its PATH or installs dependencies first. The version
+  # comes from "packageManager" in package.json. The install is a fast no-op when
+  # Netlify has already installed from pnpm-lock.yaml.
+  command = "corepack pnpm install --frozen-lockfile && corepack pnpm -F @roamai/web build"
   publish = "apps/web/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  COREPACK_ENABLE_DOWNLOAD_PROMPT = "0"
 
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
-
-[context.production.environment]
-  NODE_VERSION = "18.17.0"
-  NPM_VERSION = "9.8.1"
-  PNPM_VERSION = "8.6.0"
-  CI = "true"

@@ -4,6 +4,7 @@
   "private": true,
   "description": "VoyageAI - A responsive, local-first travel planning interface",
   "type": "module",
+  "packageManager": "pnpm@9.15.9",
   "workspaces": [
     "apps/*",
     "packages/*"
