@@ -144,6 +144,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState<'rating' | 'price' | 'duration'>('rating');
   const [categoryFilter, setCategoryFilter] = useState<string | 'all'>('all');
+  const [minPrice, setMinPrice] = useState(0);
   const [maxPrice, setMaxPrice] = useState(100);
   const [showAllAttractions, setShowAllAttractions] = useState(true);
 
@@ -185,12 +186,12 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
   const cityKey = destination.toLowerCase();
   const allCityAttractions = ALL_ATTRACTIONS[cityKey] || [];
 
-  // Filter attractions by price and other criteria
+  // Filter attractions by price range and other criteria
   const filteredAttractions = allCityAttractions.filter((activity: any) => {
     const matchesSearch = activity.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
                          activity.description.toLowerCase().includes(searchQuery.toLowerCase());
     const matchesCategory = categoryFilter === 'all' || activity.category === categoryFilter;
-    const matchesPrice = activity.cost <= maxPrice;
+    const matchesPrice = activity.cost >= minPrice && activity.cost <= maxPrice;
     return matchesSearch && matchesCategory && matchesPrice;
   }).sort((a: any, b: any) => {
     switch (sortBy) {
@@ -306,11 +307,16 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
             </div>
 
             {showAllAttractions && (
-              <div className="filter-group">
-                <label>Max Price: €{maxPrice}</label>
-                <input type="range" min="0" max="100" value={maxPrice} onChange={(e) => setMaxPrice(Number(e.target.value))} className="filter-select" style={{ padding: '0.5rem', cursor: 'pointer' }} />
-                <span style={{ fontSize: '0.8rem', color: '#6b7280' }}>€0 - €100</span>
-              </div>
+              <>
+                <div className="filter-group">
+                  <label>Min Price: €{minPrice}</label>
+                  <input type="range" min="0" max="100" value={minPrice} onChange={(e) => setMinPrice(Number(e.target.value))} className="filter-select" style={{ padding: '0.5rem', cursor: 'pointer' }} />
+                </div>
+                <div className="filter-group">
+                  <label>Max Price: €{maxPrice}</label>
+                  <input type="range" min="0" max="100" value={maxPrice} onChange={(e) => setMaxPrice(Number(e.target.value))} className="filter-select" style={{ padding: '0.5rem', cursor: 'pointer' }} />
+                </div>
+              </>
             )}
 
             <div className="filter-group">
@@ -325,7 +331,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
         {/* All Attractions List */}
         {showAllAttractions && (
           <div className="itineraries-list">
-            <h2>📍 All Attractions in {destination} (Under €100)</h2>
+            <h2>📍 All Attractions in {destination} (€{minPrice} - €{maxPrice})</h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '1rem' }}>
               {filteredAttractions.length > 0 ? (
                 filteredAttractions.map((attraction: any, i: number) => (
@@ -348,7 +354,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
                 ))
               ) : (
                 <div style={{ gridColumn: '1/-1', padding: '2rem', textAlign: 'center', color: '#6b7280' }}>
-                  No attractions match your filters (Max price: €{maxPrice})
+                  No attractions match your filters (Price range: €{minPrice} - €{maxPrice})
                 </div>
               )}
             </div>
