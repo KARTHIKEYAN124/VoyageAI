@@ -2,7 +2,7 @@
   "name": "@roamai/mobile",
   "version": "0.1.0",
   "type": "module",
-  "description": "RoamAI mobile application (React Native/Expo)",
+  "description": "VoyageAI mobile application (React Native/Expo)",
   "scripts": {
     "dev": "expo start",
     "build": "eas build",

@@ -1,8 +1,8 @@
-# 🌍 RoamAI - AI-Powered Travel Planning Application
+# 🌍 VoyageAI - AI-Powered Travel Planning Application
 
 **Smart trip planning with real-time weather integration and AI-generated itineraries**
 
-[![GitHub](https://img.shields.io/badge/GitHub-KARTHIKEYAN124%2FRoamAI-blue?style=flat-square&logo=github)](https://github.com/KARTHIKEYAN124/RoamAI)
+[![GitHub](https://img.shields.io/badge/GitHub-KARTHIKEYAN124%2FVoyageAI-blue?style=flat-square&logo=github)](https://github.com/KARTHIKEYAN124/VoyageAI)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Vite](https://img.shields.io/badge/Built%20with-Vite-purple?style=flat-square)](https://vitejs.dev)
 [![React](https://img.shields.io/badge/React-18-blue?style=flat-square&logo=react)](https://react.dev)
@@ -26,9 +26,9 @@
 
 ## 🎯 Overview
 
-**RoamAI** is a comprehensive travel planning application that helps users discover, explore, and plan perfect trips across 11 global cities. Powered by AI-driven itinerary generation and real-time weather data, RoamAI provides personalized recommendations based on user preferences, budget, and interests.
+**VoyageAI** is a comprehensive travel planning application that helps users discover, explore, and plan perfect trips across 11 global cities. Powered by AI-driven itinerary generation and real-time weather data, VoyageAI provides personalized recommendations based on user preferences, budget, and interests.
 
-### Why RoamAI?
+### Why VoyageAI?
 
 ✨ **Smart Recommendations** - AI-generated itineraries based on your interests and budget
 🌦️ **Weather-Aware** - Real-time weather conditions inform activity recommendations
@@ -149,8 +149,8 @@ Each attraction displays:
 
 ```bash
 # Clone the repository
-git clone https://github.com/KARTHIKEYAN124/RoamAI.git
-cd RoamAI
+git clone https://github.com/KARTHIKEYAN124/VoyageAI.git
+cd VoyageAI
 
 # Install dependencies (all workspaces)
 pnpm install
@@ -178,7 +178,7 @@ ls apps/web/dist
 ### Starting the App
 
 ```bash
-cd F:/RoamAI
+cd F:/VoyageAI
 pnpm dev
 ```
 
@@ -230,7 +230,7 @@ Then open http://localhost:5173 in your browser.
 ## 📁 Project Structure
 
 ```
-RoamAI/
+VoyageAI/
 ├── apps/
 │   └── web/                    # React frontend
 │       ├── src/
@@ -310,8 +310,8 @@ const weatherData = await fetch(
 
 ```bash
 # Fork & Clone
-git clone https://github.com/KARTHIKEYAN124/RoamAI.git
-cd RoamAI
+git clone https://github.com/KARTHIKEYAN124/VoyageAI.git
+cd VoyageAI
 pnpm install
 
 # Create Feature Branch
@@ -372,9 +372,9 @@ MIT License - see LICENSE file for details
 
 ## 💬 Support
 
-- 🐛 **Report Issues**: https://github.com/KARTHIKEYAN124/RoamAI/issues
-- 💡 **Feature Requests**: https://github.com/KARTHIKEYAN124/RoamAI/discussions
-- 🐙 **GitHub**: https://github.com/KARTHIKEYAN124/RoamAI
+- 🐛 **Report Issues**: https://github.com/KARTHIKEYAN124/VoyageAI/issues
+- 💡 **Feature Requests**: https://github.com/KARTHIKEYAN124/VoyageAI/discussions
+- 🐙 **GitHub**: https://github.com/KARTHIKEYAN124/VoyageAI
 
 ---
 
@@ -396,7 +396,7 @@ This project demonstrates:
 
 ```bash
 # Clone, install, and run in one command
-git clone https://github.com/KARTHIKEYAN124/RoamAI.git && cd RoamAI && pnpm install && pnpm dev
+git clone https://github.com/KARTHIKEYAN124/VoyageAI.git && cd VoyageAI && pnpm install && pnpm dev
 ```
 
 Then visit: **http://localhost:5173**

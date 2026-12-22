@@ -1,6 +1,6 @@
 # @roamai/mobile
 
-RoamAI mobile application - A cross-platform travel planning interface built with React Native and Expo.
+VoyageAI mobile application - A cross-platform travel planning interface built with React Native and Expo.
 
 ## Features
 
@@ -90,7 +90,7 @@ Main configuration file for Expo:
 ```json
 {
   "expo": {
-    "name": "RoamAI",
+    "name": "VoyageAI",
     "slug": "roamai",
     "version": "0.1.0",
     "platforms": ["ios", "android"],

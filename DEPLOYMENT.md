@@ -1,4 +1,4 @@
-# 🚀 RoamAI Deployment Guide
+# 🚀 VoyageAI Deployment Guide
 
 ## Netlify Deployment (Recommended - Free)
 
@@ -11,7 +11,7 @@
 2. **Connect GitHub Repository**
    - Click "New site from Git"
    - Choose "GitHub"
-   - Select: `KARTHIKEYAN124/RoamAI`
+   - Select: `KARTHIKEYAN124/VoyageAI`
 
 3. **Configure Build Settings**
    - Build command: (Netlify auto-detects from netlify.toml)
@@ -33,7 +33,7 @@ npm install -g netlify-cli
 netlify login
 
 # Deploy
-cd F:/RoamAI
+cd F:/VoyageAI
 netlify deploy --prod
 
 # Your site is now live!
@@ -51,7 +51,7 @@ netlify deploy --prod
 
 2. **Import GitHub Repository**
    - Click "New Project"
-   - Import: `KARTHIKEYAN124/RoamAI`
+   - Import: `KARTHIKEYAN124/VoyageAI`
    - Framework: Vite
    - Root Directory: `apps/web`
 
@@ -72,7 +72,7 @@ netlify deploy --prod
    - Connect GitHub account
 
 2. **Create Project**
-   - Select: `RoamAI` repository
+   - Select: `VoyageAI` repository
    - Framework: Vite (auto-detected)
    - Build command: (from netlify.toml)
    - Publish directory: `apps/web/dist`
@@ -89,7 +89,7 @@ netlify deploy --prod
 
 ```bash
 # Build the app
-cd F:/RoamAI/apps/web
+cd F:/VoyageAI/apps/web
 pnpm build
 
 # Create gh-pages branch
@@ -323,4 +323,4 @@ If deployment fails:
 
 ---
 
-**Your RoamAI app is ready to go live! 🚀**
+**Your VoyageAI app is ready to go live! 🚀**

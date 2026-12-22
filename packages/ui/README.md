@@ -1,6 +1,6 @@
 # @roamai/ui
 
-A shared UI component library for RoamAI travel app built with React, TypeScript, Tailwind CSS, and shadcn/ui patterns.
+A shared UI component library for VoyageAI travel app built with React, TypeScript, Tailwind CSS, and shadcn/ui patterns.
 
 ## Features
 

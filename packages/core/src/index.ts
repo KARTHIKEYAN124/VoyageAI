@@ -1,5 +1,5 @@
 /**
- * Core utilities and types for RoamAI
+ * Core utilities and types for VoyageAI
  */
 
 export * from './types'

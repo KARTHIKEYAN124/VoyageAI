@@ -1,6 +1,6 @@
-# Contributing to RoamAI
+# Contributing to VoyageAI
 
-Thank you for your interest in contributing to RoamAI! This document provides guidelines and instructions for contributing.
+Thank you for your interest in contributing to VoyageAI! This document provides guidelines and instructions for contributing.
 
 ## Getting Started
 
@@ -159,4 +159,4 @@ Please note that this project is released with a Contributor Code of Conduct. By
 
 By contributing, you agree that your contributions will be licensed under the same license as the project (MIT).
 
-Thank you for contributing to RoamAI!
+Thank you for contributing to VoyageAI!

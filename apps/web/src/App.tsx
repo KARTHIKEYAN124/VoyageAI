@@ -31,7 +31,7 @@ function App() {
   return (
     <div className="app">
       <nav className="navbar">
-        <div className="navbar-brand">🌍 RoamAI</div>
+        <div className="navbar-brand">🌍 VoyageAI</div>
         <div className="navbar-links">
           <button onClick={() => setCurrentPage('landing')}>Home</button>
           <button onClick={() => setCurrentPage('explore')}>Explore</button>

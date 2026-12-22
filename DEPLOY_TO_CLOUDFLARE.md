@@ -1,6 +1,6 @@
-# RoamAI Deployment Guide
+# VoyageAI Deployment Guide
 
-Deploy RoamAI to Cloudflare Pages for FREE with zero infrastructure costs.
+Deploy VoyageAI to Cloudflare Pages for FREE with zero infrastructure costs.
 
 ## 1. Prerequisites
 

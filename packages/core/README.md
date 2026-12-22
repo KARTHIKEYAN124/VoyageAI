@@ -1,6 +1,6 @@
 # @roamai/core
 
-Core utilities, types, and business logic for RoamAI applications.
+Core utilities, types, and business logic for VoyageAI applications.
 
 ## Features
 

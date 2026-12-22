@@ -10,8 +10,8 @@
 ### Step 2: Connect Repository
 - Click "New site from Git"
 - Click "GitHub"
-- Search for: `RoamAI`
-- Select: `KARTHIKEYAN124/RoamAI`
+- Search for: `VoyageAI`
+- Select: `KARTHIKEYAN124/VoyageAI`
 
 ### Step 3: Configure Build
 - **Build command**: `pnpm -F @roamai/web build`
@@ -36,7 +36,7 @@
 ### Step 2: Import Repository
 - Click "New Project"
 - Click "Import Git Repository"
-- Search: `RoamAI`
+- Search: `VoyageAI`
 - Click "Import"
 
 ### Step 3: Configure
@@ -58,7 +58,7 @@
 ### Step 2: Connect GitHub
 - Click "Connect to Git"
 - Authorize GitHub
-- Select: `RoamAI`
+- Select: `VoyageAI`
 
 ### Step 3: Deploy
 - Build command: `pnpm -F @roamai/web build`
@@ -84,7 +84,7 @@
 4. Copy "Site ID"
 
 ### Step 3: Add GitHub Secrets
-1. Go to: https://github.com/KARTHIKEYAN124/RoamAI
+1. Go to: https://github.com/KARTHIKEYAN124/VoyageAI
 2. Settings → Secrets and variables → Actions
 3. Click "New repository secret"
 4. Add:
@@ -96,7 +96,7 @@
 
 ### Step 4: Push to Trigger
 ```bash
-cd F:/RoamAI
+cd F:/VoyageAI
 git push
 ```
 

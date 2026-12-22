@@ -109,7 +109,7 @@ export interface ResearchScenario {
   timestamp: Date;
 }
 
-export class RoamAIDB extends Dexie {
+export class VoyageAIDB extends Dexie {
   userPreferences!: Table<UserPreferences>;
   savedTrips!: Table<SavedTrip>;
   travelHistory!: Table<TravelHistory>;
@@ -134,7 +134,7 @@ export class RoamAIDB extends Dexie {
   }
 }
 
-export const db = new RoamAIDB();
+export const db = new VoyageAIDB();
 
 export async function initializeDatabase() {
   try {

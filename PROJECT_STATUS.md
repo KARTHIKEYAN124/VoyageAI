@@ -1,4 +1,4 @@
-# RoamAI Project Status
+# VoyageAI Project Status
 
 ## ✅ Completed
 
@@ -104,7 +104,7 @@ wrangler pages deploy apps/web/dist
 ## 🎯 Architecture Overview
 
 ```
-RoamAI/
+VoyageAI/
 ├── apps/
 │   ├── web/           # React Vite web app (267KB)
 │   └── mobile/        # Capacitor for iOS/Android (future)

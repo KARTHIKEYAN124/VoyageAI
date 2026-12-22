@@ -1,6 +1,6 @@
 {
-  "name": "🌍 RoamAI - AI Travel Planner",
-  "short_name": "RoamAI",
+  "name": "🌍 VoyageAI - AI Travel Planner",
+  "short_name": "VoyageAI",
   "description": "AI-Powered Travel Planning with Real-Time Weather",
   "start_url": "/",
   "display": "standalone",

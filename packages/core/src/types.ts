@@ -1,5 +1,5 @@
 /**
- * Common type definitions for RoamAI
+ * Common type definitions for VoyageAI
  */
 
 export interface Trip {

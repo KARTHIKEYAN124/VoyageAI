@@ -2,7 +2,7 @@
   "name": "@roamai/api",
   "version": "0.1.0",
   "type": "module",
-  "description": "RoamAI API client and types",
+  "description": "VoyageAI API client and types",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {

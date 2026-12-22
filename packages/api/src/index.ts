@@ -1,5 +1,5 @@
 /**
- * API client for RoamAI
+ * API client for VoyageAI
  */
 
 export * from './client'

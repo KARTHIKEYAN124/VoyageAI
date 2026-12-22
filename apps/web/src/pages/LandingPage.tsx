@@ -20,7 +20,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
       </section>
 
       <section className="features">
-        <h2>Why RoamAI?</h2>
+        <h2>Why VoyageAI?</h2>
         <div className="feature-grid">
           <div className="feature-card">
             <div className="icon">🤖</div>

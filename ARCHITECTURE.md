@@ -1,6 +1,6 @@
 # Architecture Overview
 
-RoamAI is a modern, full-stack travel planning application using a monorepo structure with shared packages.
+VoyageAI is a modern, full-stack travel planning application using a monorepo structure with shared packages.
 
 ## High-Level Architecture
 

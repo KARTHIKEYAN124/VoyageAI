@@ -2,7 +2,7 @@
   "name": "roamai-monorepo",
   "version": "0.1.0",
   "private": true,
-  "description": "RoamAI - A responsive, local-first travel planning interface",
+  "description": "VoyageAI - A responsive, local-first travel planning interface",
   "type": "module",
   "workspaces": [
     "apps/*",

@@ -1,6 +1,6 @@
 # @roamai/local-storage
 
-Local storage layer for RoamAI using Dexie.js database schema.
+Local storage layer for VoyageAI using Dexie.js database schema.
 
 ## Overview
 
@@ -276,7 +276,7 @@ researchScenarios: ++id, type, status, name
 
 ## Contributing
 
-See the main RoamAI repository for contribution guidelines.
+See the main VoyageAI repository for contribution guidelines.
 
 ## License
 

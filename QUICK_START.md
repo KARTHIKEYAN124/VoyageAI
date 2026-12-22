@@ -1,4 +1,4 @@
-# RoamAI Quick Start Guide
+# VoyageAI Quick Start Guide
 
 Deploy your intelligent travel planning app to production in 5 minutes.
 
@@ -7,7 +7,7 @@ Deploy your intelligent travel planning app to production in 5 minutes.
 ### Step 1: Create GitHub Repository (2 minutes)
 
 ```bash
-cd F:\RoamAI
+cd F:\VoyageAI
 git remote add origin https://github.com/YOUR_USERNAME/roamai.git
 git branch -M main
 git push -u origin main
@@ -30,7 +30,7 @@ Done! Your app is live at `https://roamai.pages.dev`
 ### Setup
 
 ```bash
-cd F:\RoamAI
+cd F:\VoyageAI
 pnpm install
 pnpm dev
 ```
@@ -47,7 +47,7 @@ pnpm preview
 ## 📁 Project Structure
 
 ```
-RoamAI/
+VoyageAI/
 ├── apps/web/           # React web app
 ├── packages/           # Shared libraries
 │   ├── planning-engine/

@@ -2,7 +2,7 @@
   "name": "@roamai/core",
   "version": "0.1.0",
   "type": "module",
-  "description": "RoamAI core utilities and logic",
+  "description": "VoyageAI core utilities and logic",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {

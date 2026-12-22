@@ -1,5 +1,5 @@
 /**
- * Utility functions for RoamAI
+ * Utility functions for VoyageAI
  */
 
 export function formatDate(date: Date): string {

@@ -1,6 +1,6 @@
 # @roamai/api
 
-API client and type definitions for RoamAI backend integration.
+API client and type definitions for VoyageAI backend integration.
 
 ## Features
 

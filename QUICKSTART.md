@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-Get RoamAI running in minutes!
+Get VoyageAI running in minutes!
 
 ## Prerequisites
 
@@ -38,7 +38,7 @@ pnpm --filter @roamai/web dev
 The app opens automatically at `http://localhost:5173`.
 
 **What you'll see:**
-- RoamAI header
+- VoyageAI header
 - Welcome message
 - Counter demo
 - Getting started information
@@ -268,4 +268,4 @@ For issues:
 
 ## Happy Coding!
 
-RoamAI is ready for development. Start building! 🚀
+VoyageAI is ready for development. Start building! 🚀

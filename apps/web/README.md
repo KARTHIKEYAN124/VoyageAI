@@ -1,6 +1,6 @@
 # @roamai/web
 
-RoamAI web application - A responsive, local-first travel planning interface built with React, TypeScript, Vite, and Tailwind CSS.
+VoyageAI web application - A responsive, local-first travel planning interface built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Features
 
