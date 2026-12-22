@@ -1,0 +1,12 @@
+[build]
+  command = "pnpm install && pnpm -F @roamai/web build"
+  publish = "apps/web/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.environment]
+  NODE_VERSION = "18"
+  CI = "true"
