@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { generateItineraries } from '@roamai/planning-engine';
+import { WeatherDisplay } from '../components/WeatherDisplay';
 
 interface PlannerPageProps {
   onNavigate: (page: 'landing' | 'dashboard' | 'planner' | 'live' | 'explore') => void;
@@ -42,6 +43,8 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
       <div className="planner-container">
         <h1>🌍 AI Trip Planner</h1>
         <p style={{ color: '#6b7280', marginBottom: '1.5rem' }}>Create your perfect itinerary with AI-powered recommendations</p>
+
+        <WeatherDisplay city={destination} />
 
         <div className="planner-form">
           <div className="form-group">
@@ -120,16 +123,28 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
                 </div>
 
                 <div style={{ marginBottom: '1rem' }}>
-                  <h4 style={{ marginBottom: '0.75rem' }}>📍 Activities</h4>
-                  <div style={{ maxHeight: '200px', overflowY: 'auto' }}>
-                    {itinerary.activities.map((activity: any, i: number) => (
-                      <div key={i} style={{ padding: '0.75rem', background: '#f9fafb', marginBottom: '0.5rem', borderRadius: '0.25rem', fontSize: '0.9rem' }}>
-                        <div style={{ fontWeight: '600' }}>{i + 1}. {activity.name}</div>
-                        <div style={{ color: '#6b7280', fontSize: '0.85rem' }}>
-                          ⭐ {activity.rating} • €{activity.estimatedCost} • {activity.duration}min • {activity.category}
+                  <h4 style={{ marginBottom: '0.75rem' }}>📍 Weather-Optimized Activities</h4>
+                  <div style={{ background: '#fef3c7', padding: '0.75rem', borderRadius: '0.5rem', marginBottom: '1rem', fontSize: '0.85rem', color: '#92400e' }}>
+                    ⚠️ <strong>Pro Tip:</strong> Activities are sorted by current weather suitability. Check the category to prioritize based on conditions!
+                  </div>
+                  <div style={{ maxHeight: '250px', overflowY: 'auto' }}>
+                    {itinerary.activities.map((activity: any, i: number) => {
+                      const weatherIcons: Record<string, string> = {
+                        museums: '🏛️ Indoor - Perfect for any weather',
+                        culture: '🏢 Mostly indoor',
+                        food: '🍽️ Indoor dining',
+                        landmarks: '🏰 Outdoor - Check weather',
+                        nature: '🌳 Outdoor - Best when clear',
+                      };
+                      return (
+                        <div key={i} style={{ padding: '0.75rem', background: '#f9fafb', marginBottom: '0.5rem', borderRadius: '0.25rem', fontSize: '0.9rem', borderLeft: '3px solid #3b82f6' }}>
+                          <div style={{ fontWeight: '600' }}>{i + 1}. {activity.name}</div>
+                          <div style={{ color: '#6b7280', fontSize: '0.85rem', marginTop: '0.25rem' }}>
+                            ⭐ {activity.rating} • €{activity.estimatedCost} • {activity.duration}min • {weatherIcons[activity.category] || activity.category}
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
 

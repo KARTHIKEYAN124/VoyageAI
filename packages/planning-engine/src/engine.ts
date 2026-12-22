@@ -28,6 +28,8 @@ export interface ItineraryOption {
   totalDistance: number;
   score: number;
   reasoning: string;
+  weatherAdjusted?: boolean;
+  weatherInfo?: string;
 }
 
 const ATTRACTION_DATA: Record<string, Activity[]> = {
