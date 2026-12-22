@@ -403,6 +403,6 @@ Then visit: **http://localhost:5173**
 
 ---
 
-**Made with ❤️ by [KARTHIKEYAN124](https://github.com/KARTHIKEYAN124)**
+
 
 **Happy Travel Planning! 🌍✈️**
