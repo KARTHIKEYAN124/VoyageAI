@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm install && pnpm -F @roamai/web build"
+  command = "npm install -g pnpm && pnpm install && pnpm -F @roamai/web build"
   publish = "apps/web/dist"
 
 [[redirects]]
@@ -8,5 +8,7 @@
   status = 200
 
 [context.production.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "18.17.0"
+  NPM_VERSION = "9.8.1"
+  PNPM_VERSION = "8.6.0"
   CI = "true"
