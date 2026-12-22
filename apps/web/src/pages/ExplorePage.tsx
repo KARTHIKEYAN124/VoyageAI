@@ -8,11 +8,17 @@ export const ExplorePage: React.FC<ExplorePageProps> = ({ onNavigate }) => {
   const [selectedCity, setSelectedCity] = useState('berlin');
 
   const cities = [
-    { id: 'berlin', name: 'Berlin', country: 'Germany', image: '🏛️', attractions: 25 },
-    { id: 'amsterdam', name: 'Amsterdam', country: 'Netherlands', image: '🚲', attractions: 18 },
-    { id: 'barcelona', name: 'Barcelona', country: 'Spain', image: '🏖️', attractions: 22 },
-    { id: 'paris', name: 'Paris', country: 'France', image: '🗼', attractions: 30 },
-    { id: 'rome', name: 'Rome', country: 'Italy', image: '🏛️', attractions: 28 },
+    { id: 'berlin', name: 'Berlin', country: 'Germany', image: '🏛️', attractions: 5 },
+    { id: 'amsterdam', name: 'Amsterdam', country: 'Netherlands', image: '🚲', attractions: 4 },
+    { id: 'barcelona', name: 'Barcelona', country: 'Spain', image: '🏖️', attractions: 4 },
+    { id: 'paris', name: 'Paris', country: 'France', image: '🗼', attractions: 4 },
+    { id: 'rome', name: 'Rome', country: 'Italy', image: '🏛️', attractions: 4 },
+    { id: 'london', name: 'London', country: 'United Kingdom', image: '👑', attractions: 4 },
+    { id: 'tokyo', name: 'Tokyo', country: 'Japan', image: '🗾', attractions: 4 },
+    { id: 'newyork', name: 'New York', country: 'USA', image: '🗽', attractions: 4 },
+    { id: 'dubai', name: 'Dubai', country: 'UAE', image: '🏙️', attractions: 4 },
+    { id: 'sydney', name: 'Sydney', country: 'Australia', image: '🦘', attractions: 4 },
+    { id: 'bangkok', name: 'Bangkok', country: 'Thailand', image: '🏯', attractions: 4 },
   ];
 
   return (
