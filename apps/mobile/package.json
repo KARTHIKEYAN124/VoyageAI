@@ -1,0 +1,27 @@
+{
+  "name": "@roamai/mobile",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "RoamAI mobile application (React Native/Expo)",
+  "scripts": {
+    "dev": "expo start",
+    "build": "eas build",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint . --ext .ts,.tsx",
+    "clean": "rm -rf .expo"
+  },
+  "dependencies": {
+    "@roamai/ui": "workspace:*",
+    "@roamai/core": "workspace:*",
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "expo": "^50.0.0",
+    "expo-router": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.3.3"
+  }
+}

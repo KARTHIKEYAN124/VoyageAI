@@ -1,0 +1,30 @@
+name = "roamai"
+type = "javascript"
+account_id = ""
+workers_dev = true
+routes = []
+zone_id = ""
+
+[env.production]
+name = "roamai"
+routes = [{ pattern = "roamai-travel.pages.dev", zone_name = "roamai-travel.pages.dev" }]
+
+[build]
+command = "pnpm -r run build"
+cwd = "."
+watch_paths = ["apps/web/src/**/*.ts", "apps/web/src/**/*.tsx"]
+
+[[build.upload.rules]]
+type = "CompiledContentType"
+globs = ["**/*.js"]
+fallthrough = true
+
+[[build.upload.rules]]
+type = "CompiledContentType"
+globs = ["**/*.css"]
+fallthrough = true
+
+[[build.upload.rules]]
+type = "CompiledContentType"
+globs = ["**/*.svg"]
+fallthrough = true

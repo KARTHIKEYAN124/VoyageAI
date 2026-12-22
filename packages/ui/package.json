@@ -1,0 +1,12 @@
+{
+  "name": "@roamai/ui",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts"],
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
