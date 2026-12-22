@@ -392,56 +392,75 @@ button {
   border-radius: 0.5rem;
   cursor: pointer;
   transition: all 0.2s;
-  font-weight: 600;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary), #2563eb);
+  background: #3b82f6;
   color: white;
-  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
-  border: none;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.5);
+  border: 2px solid #1e40af;
 }
 
 .btn-primary:hover {
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+  background: #2563eb;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.6);
+  border-color: #1e3a8a;
 }
 
 .btn-primary:active {
-  transform: translateY(0);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.5);
 }
 
 .btn-primary:disabled {
-  background: var(--border);
+  background: #9ca3af;
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
   opacity: 0.6;
+  border-color: #6b7280;
 }
 
 .btn-secondary {
-  background: linear-gradient(135deg, var(--secondary), #7c3aed);
+  background: #8b5cf6;
   color: white;
-  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.5);
+  border: 2px solid #6d28d9;
 }
 
 .btn-secondary:hover {
-  background: linear-gradient(135deg, #7c3aed, #6d28d9);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(139, 92, 246, 0.4);
+  background: #7c3aed;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.6);
+  border-color: #5b21b6;
+}
+
+.btn-secondary:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.5);
 }
 
 .btn-danger {
-  background: linear-gradient(135deg, var(--danger), #dc2626);
+  background: #ef4444;
   color: white;
-  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.5);
+  border: 2px solid #b91c1c;
 }
 
 .btn-danger:hover {
-  background: linear-gradient(135deg, #dc2626, #b91c1c);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(239, 68, 68, 0.4);
+  background: #dc2626;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.6);
+  border-color: #991b1b;
+}
+
+.btn-danger:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.5);
 }
 
 /* Search & Filter Styles */
@@ -512,25 +531,28 @@ button {
 }
 
 .filter-btn {
-  padding: 0.5rem 1rem;
-  border: 2px solid var(--border);
-  background: white;
+  padding: 0.65rem 1.2rem;
+  border: 2px solid #d1d5db;
+  background: #f3f4f6;
   border-radius: 0.5rem;
   cursor: pointer;
   font-weight: 600;
   transition: all 0.2s;
   font-size: 0.9rem;
+  color: #374151;
 }
 
 .filter-btn:hover {
-  border-color: var(--primary);
-  background: #f0f7ff;
+  border-color: #3b82f6;
+  background: #dbeafe;
+  color: #1e40af;
 }
 
 .filter-btn.active {
-  background: var(--primary);
+  background: #3b82f6;
   color: white;
-  border-color: var(--primary);
+  border-color: #1e40af;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
 }
 
 .action-buttons {
