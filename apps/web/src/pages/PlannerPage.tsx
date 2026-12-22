@@ -27,66 +27,110 @@ const ALL_ATTRACTIONS: Record<string, any[]> = {
     { id: '2b', name: 'Berlin Wall Memorial', category: 'culture', cost: 5, duration: 90, rating: 4.7, description: 'Historic Cold War site' },
     { id: '2c', name: 'Reichstag Building', category: 'landmarks', cost: 0, duration: 75, rating: 4.7, description: 'German parliament with glass dome' },
     { id: '2d', name: 'Checkpoint Charlie', category: 'culture', cost: 15, duration: 45, rating: 4.5, description: 'Famous Cold War crossing point' },
+    { id: '2e', name: 'German Historical Museum', category: 'museums', cost: 12, duration: 150, rating: 4.5, description: 'Comprehensive German history' },
+    { id: '2f', name: 'Museum Island', category: 'museums', cost: 24, duration: 240, rating: 4.7, description: 'Five world-renowned museums' },
+    { id: '2g', name: 'Tiergarten Park', category: 'nature', cost: 0, duration: 120, rating: 4.6, description: 'Large urban park' },
+    { id: '2h', name: 'Charlottenburg Palace', category: 'landmarks', cost: 18, duration: 90, rating: 4.6, description: 'Largest palace in Berlin' },
   ],
   amsterdam: [
     { id: '3', name: 'Anne Frank House', category: 'museums', cost: 14, duration: 120, rating: 4.7, description: 'Historic house and museum' },
     { id: '3b', name: 'Van Gogh Museum', category: 'museums', cost: 20, duration: 120, rating: 4.8, description: 'Worlds largest Van Gogh collection' },
     { id: '3c', name: 'Canal Cruise', category: 'nature', cost: 16, duration: 60, rating: 4.6, description: 'Scenic boat tour through canals' },
     { id: '3d', name: 'Vondelpark', category: 'nature', cost: 0, duration: 90, rating: 4.5, description: 'Large public park with lakes' },
+    { id: '3e', name: 'Rijksmuseum', category: 'museums', cost: 22, duration: 180, rating: 4.8, description: 'Netherlands greatest art museum' },
+    { id: '3f', name: 'Cheese Museum', category: 'food', cost: 8, duration: 60, rating: 4.4, description: 'Traditional Dutch cheese experience' },
+    { id: '3g', name: 'Red Light District Tour', category: 'culture', cost: 12, duration: 90, rating: 4.3, description: 'Historic neighborhood walking tour' },
+    { id: '3h', name: 'Bike Tour', category: 'nature', cost: 25, duration: 120, rating: 4.7, description: 'Cycling through Amsterdam' },
   ],
   barcelona: [
     { id: '4', name: 'Sagrada Familia', category: 'landmarks', cost: 26, duration: 90, rating: 4.8, description: 'Iconic Gaudí basilica' },
     { id: '4b', name: 'Park Güell', category: 'nature', cost: 10, duration: 120, rating: 4.7, description: 'Colorful Gaudí-designed park' },
     { id: '4c', name: 'Gothic Quarter', category: 'culture', cost: 0, duration: 90, rating: 4.6, description: 'Historic medieval neighborhood' },
-    { id: '4d', name: 'Beach Barceloneta', category: 'nature', cost: 0, duration: 120, rating: 4.4, description: 'Popular urban beach' },
+    { id: '4d', name: 'Beach Barcelonata', category: 'nature', cost: 0, duration: 120, rating: 4.4, description: 'Popular urban beach' },
+    { id: '4e', name: 'Casa Batlló', category: 'landmarks', cost: 24, duration: 90, rating: 4.7, description: 'Modernist masterpiece' },
+    { id: '4f', name: 'Picasso Museum', category: 'museums', cost: 12, duration: 120, rating: 4.6, description: 'Large Picasso art collection' },
+    { id: '4g', name: 'Las Ramblas Street', category: 'culture', cost: 0, duration: 60, rating: 4.5, description: 'Famous tree-lined pedestrian street' },
+    { id: '4h', name: 'Montjüic Cable Car', category: 'nature', cost: 15, duration: 45, rating: 4.5, description: 'Scenic views from hilltop' },
   ],
   paris: [
     { id: '5', name: 'Eiffel Tower', category: 'landmarks', cost: 25, duration: 90, rating: 4.9, description: 'Iconic Paris landmark' },
     { id: '5b', name: 'Louvre Museum', category: 'museums', cost: 17, duration: 180, rating: 4.8, description: 'Worlds largest art museum' },
     { id: '5c', name: 'Notre-Dame Cathedral', category: 'landmarks', cost: 0, duration: 60, rating: 4.7, description: 'Medieval Gothic cathedral' },
     { id: '5d', name: 'Champs-Élysées', category: 'culture', cost: 30, duration: 120, rating: 4.5, description: 'Famous avenue with shopping' },
+    { id: '5e', name: 'Versailles Palace', category: 'landmarks', cost: 20, duration: 240, rating: 4.8, description: 'Magnificent royal palace' },
+    { id: '5f', name: 'Arc de Triomphe', category: 'landmarks', cost: 13, duration: 60, rating: 4.6, description: 'Monumental arch' },
+    { id: '5g', name: 'Seine River Cruise', category: 'nature', cost: 15, duration: 90, rating: 4.7, description: 'Boat tour of Paris landmarks' },
+    { id: '5h', name: 'Montmartre District', category: 'culture', cost: 0, duration: 120, rating: 4.6, description: 'Historic artistic neighborhood' },
   ],
   rome: [
     { id: '6', name: 'Colosseum', category: 'landmarks', cost: 18, duration: 90, rating: 4.8, description: 'Ancient Roman amphitheater' },
     { id: '6b', name: 'Vatican Museums', category: 'museums', cost: 20, duration: 180, rating: 4.8, description: 'Largest Vatican art collection' },
     { id: '6c', name: 'Roman Forum', category: 'landmarks', cost: 13, duration: 90, rating: 4.6, description: 'Ancient Roman ruins' },
     { id: '6d', name: 'Trevi Fountain', category: 'landmarks', cost: 0, duration: 45, rating: 4.7, description: 'Baroque fountain' },
+    { id: '6e', name: 'Pantheon', category: 'landmarks', cost: 0, duration: 60, rating: 4.8, description: 'Ancient Roman temple' },
+    { id: '6f', name: 'Spanish Steps', category: 'culture', cost: 0, duration: 45, rating: 4.5, description: 'Famous staircase and meeting point' },
+    { id: '6g', name: 'Sistine Chapel', category: 'landmarks', cost: 20, duration: 120, rating: 4.9, description: 'Michelangelo masterpiece' },
+    { id: '6h', name: 'Borghese Gallery', category: 'museums', cost: 15, duration: 120, rating: 4.7, description: 'Art museum in villa' },
   ],
   london: [
     { id: '7', name: 'Big Ben & Houses of Parliament', category: 'landmarks', cost: 20, duration: 75, rating: 4.7, description: 'Iconic Gothic buildings' },
     { id: '7b', name: 'British Museum', category: 'museums', cost: 0, duration: 120, rating: 4.8, description: 'World history and culture' },
     { id: '7c', name: 'Tower Bridge', category: 'landmarks', cost: 11, duration: 60, rating: 4.6, description: 'Victorian bascule bridge' },
     { id: '7d', name: 'Buckingham Palace', category: 'landmarks', cost: 0, duration: 60, rating: 4.5, description: 'Royal residence' },
+    { id: '7e', name: 'Tower of London', category: 'landmarks', cost: 32, duration: 120, rating: 4.7, description: 'Historic royal fortress' },
+    { id: '7f', name: 'Westminster Abbey', category: 'landmarks', cost: 23, duration: 90, rating: 4.6, description: 'Gothic abbey church' },
+    { id: '7g', name: 'London Eye', category: 'landmarks', cost: 29, duration: 90, rating: 4.5, description: 'Giant observation wheel' },
+    { id: '7h', name: 'Piccadilly Circus', category: 'culture', cost: 0, duration: 45, rating: 4.4, description: 'Iconic public space' },
   ],
   tokyo: [
     { id: '8', name: 'Senso-ji Temple', category: 'culture', cost: 0, duration: 90, rating: 4.7, description: 'Ancient Buddhist temple' },
     { id: '8b', name: 'Meiji Shrine', category: 'culture', cost: 0, duration: 90, rating: 4.6, description: 'Shinto shrine in forested area' },
     { id: '8c', name: 'Tokyo Tower', category: 'landmarks', cost: 22, duration: 90, rating: 4.5, description: 'Iconic red telecommunications tower' },
     { id: '8d', name: 'Shibuya Crossing', category: 'culture', cost: 0, duration: 45, rating: 4.6, description: 'Worlds busiest pedestrian crossing' },
+    { id: '8e', name: 'Tsukiji Outer Market', category: 'food', cost: 0, duration: 120, rating: 4.7, description: 'Fresh seafood market' },
+    { id: '8f', name: 'teamLab Borderless', category: 'museums', cost: 32, duration: 180, rating: 4.8, description: 'Digital art museum' },
+    { id: '8g', name: 'Akihabara District', category: 'culture', cost: 0, duration: 90, rating: 4.5, description: 'Electronics and anime district' },
+    { id: '8h', name: 'Harajuku Street Style', category: 'culture', cost: 0, duration: 60, rating: 4.4, description: 'Youth fashion and culture' },
   ],
   bangkok: [
     { id: '12', name: 'Grand Palace', category: 'landmarks', cost: 15, duration: 120, rating: 4.8, description: 'Stunning royal palace' },
     { id: '12b', name: 'Wat Pho Temple', category: 'culture', cost: 5, duration: 90, rating: 4.7, description: 'Temple with giant reclining Buddha' },
     { id: '12c', name: 'Floating Markets', category: 'culture', cost: 20, duration: 150, rating: 4.6, description: 'Traditional floating market' },
     { id: '12d', name: 'Street Food Tour', category: 'food', cost: 25, duration: 180, rating: 4.8, description: 'Thai culinary experience' },
+    { id: '12e', name: 'Wat Saket', category: 'culture', cost: 3, duration: 75, rating: 4.6, description: 'Golden Mount temple' },
+    { id: '12f', name: 'Damnoen Saduak Market', category: 'culture', cost: 35, duration: 180, rating: 4.5, description: 'Famous floating market' },
+    { id: '12g', name: 'Muay Thai Training', category: 'culture', cost: 40, duration: 120, rating: 4.7, description: 'Traditional boxing experience' },
+    { id: '12h', name: 'Chao Phraya River Dinner', category: 'food', cost: 45, duration: 150, rating: 4.6, description: 'Dinner cruise with views' },
   ],
   dubai: [
     { id: '10', name: 'Burj Khalifa', category: 'landmarks', cost: 30, duration: 90, rating: 4.7, description: 'Worlds tallest building' },
     { id: '10b', name: 'Dubai Mall', category: 'culture', cost: 0, duration: 120, rating: 4.5, description: 'Massive shopping mall' },
     { id: '10c', name: 'Palm Jumeirah', category: 'nature', cost: 0, duration: 90, rating: 4.4, description: 'Man-made island resort' },
     { id: '10d', name: 'Desert Safari', category: 'nature', cost: 60, duration: 180, rating: 4.6, description: 'Dune exploration and camping' },
+    { id: '10e', name: 'Gold Souk', category: 'culture', cost: 0, duration: 90, rating: 4.5, description: 'Traditional gold market' },
+    { id: '10f', name: 'Dubai Fountain Show', category: 'culture', cost: 0, duration: 30, rating: 4.6, description: 'Musical water fountain display' },
+    { id: '10g', name: 'Ski Dubai', category: 'nature', cost: 75, duration: 180, rating: 4.5, description: 'Indoor ski resort' },
+    { id: '10h', name: 'Deira Old Souk', category: 'culture', cost: 0, duration: 120, rating: 4.4, description: 'Historic trading district' },
   ],
   newyork: [
     { id: '9', name: 'Statue of Liberty', category: 'landmarks', cost: 24, duration: 120, rating: 4.8, description: 'Iconic American monument' },
     { id: '9b', name: 'Metropolitan Museum', category: 'museums', cost: 28, duration: 150, rating: 4.8, description: 'Worlds largest art museum' },
     { id: '9c', name: 'Central Park', category: 'nature', cost: 0, duration: 120, rating: 4.7, description: 'Large urban park' },
     { id: '9d', name: 'Times Square', category: 'landmarks', cost: 0, duration: 60, rating: 4.4, description: 'Major commercial intersection' },
+    { id: '9e', name: 'Empire State Building', category: 'landmarks', cost: 29, duration: 90, rating: 4.7, description: 'Art Deco skyscraper' },
+    { id: '9f', name: 'Natural History Museum', category: 'museums', cost: 28, duration: 150, rating: 4.7, description: 'Dinosaurs and nature exhibits' },
+    { id: '9g', name: 'Brooklyn Bridge Walk', category: 'nature', cost: 0, duration: 60, rating: 4.8, description: 'Iconic bridge crossing' },
+    { id: '9h', name: 'Broadway Show', category: 'culture', cost: 85, duration: 180, rating: 4.8, description: 'World-class theatrical performance' },
   ],
   sydney: [
     { id: '11', name: 'Sydney Opera House', category: 'landmarks', cost: 45, duration: 90, rating: 4.9, description: 'Iconic architectural masterpiece' },
     { id: '11b', name: 'Bondi Beach', category: 'nature', cost: 0, duration: 120, rating: 4.7, description: 'Famous sandy beach' },
     { id: '11c', name: 'Blue Mountains', category: 'nature', cost: 50, duration: 480, rating: 4.8, description: 'Mountain range with scenic views' },
     { id: '11d', name: 'Australian Museum', category: 'museums', cost: 15, duration: 120, rating: 4.5, description: 'Natural history and Aboriginal culture' },
+    { id: '11e', name: 'Harbour Bridge Climb', category: 'landmarks', cost: 68, duration: 180, rating: 4.8, description: 'Climb iconic bridge' },
+    { id: '11f', name: 'Taronga Zoo', category: 'nature', cost: 50, duration: 180, rating: 4.7, description: 'Zoo with harbor views' },
+    { id: '11g', name: 'Manly Beach Coastal Walk', category: 'nature', cost: 0, duration: 120, rating: 4.8, description: 'Scenic beach to beach walk' },
+    { id: '11h', name: 'Royal Botanic Garden', category: 'nature', cost: 0, duration: 90, rating: 4.6, description: 'Beautiful botanical gardens' },
   ],
 };
 
@@ -100,6 +144,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState<'rating' | 'price' | 'duration'>('rating');
   const [categoryFilter, setCategoryFilter] = useState<string | 'all'>('all');
+  const [maxPrice, setMaxPrice] = useState(100);
   const [showAllAttractions, setShowAllAttractions] = useState(true);
 
   const allInterests = ['culture', 'food', 'nature', 'landmarks', 'museums'];
@@ -140,12 +185,13 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
   const cityKey = destination.toLowerCase();
   const allCityAttractions = ALL_ATTRACTIONS[cityKey] || [];
 
-  // Filter attractions
+  // Filter attractions by price and other criteria
   const filteredAttractions = allCityAttractions.filter((activity: any) => {
     const matchesSearch = activity.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
                          activity.description.toLowerCase().includes(searchQuery.toLowerCase());
     const matchesCategory = categoryFilter === 'all' || activity.category === categoryFilter;
-    return matchesSearch && matchesCategory;
+    const matchesPrice = activity.cost <= maxPrice;
+    return matchesSearch && matchesCategory && matchesPrice;
   }).sort((a: any, b: any) => {
     switch (sortBy) {
       case 'rating':
@@ -235,7 +281,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
         {/* Search & Filter Bar */}
         <div className="search-filter-container">
           <h3 style={{ marginTop: 0, marginBottom: '1rem' }}>🔍 Search & Filter {showAllAttractions ? 'All Attractions' : 'Itinerary'}</h3>
-          
+
           <input type="text" placeholder="Search by name or description..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} className="search-box" />
 
           <div className="filter-row">
@@ -259,6 +305,14 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
               </select>
             </div>
 
+            {showAllAttractions && (
+              <div className="filter-group">
+                <label>Max Price: €{maxPrice}</label>
+                <input type="range" min="0" max="100" value={maxPrice} onChange={(e) => setMaxPrice(Number(e.target.value))} className="filter-select" style={{ padding: '0.5rem', cursor: 'pointer' }} />
+                <span style={{ fontSize: '0.8rem', color: '#6b7280' }}>€0 - €100</span>
+              </div>
+            )}
+
             <div className="filter-group">
               <label>Results:</label>
               <div style={{ padding: '0.75rem', background: '#f3f4f6', borderRadius: '0.5rem', textAlign: 'center', fontWeight: '600', color: '#3b82f6' }}>
@@ -271,7 +325,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
         {/* All Attractions List */}
         {showAllAttractions && (
           <div className="itineraries-list">
-            <h2>📍 All Attractions in {destination}</h2>
+            <h2>📍 All Attractions in {destination} (Under €100)</h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '1rem' }}>
               {filteredAttractions.length > 0 ? (
                 filteredAttractions.map((attraction: any, i: number) => (
@@ -279,6 +333,7 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
                     <div style={{ fontWeight: '700', fontSize: '1.1rem', marginBottom: '0.5rem' }}>
                       {attraction.name}
                       {attraction.cost > 0 && <span style={{ float: 'right', color: '#10b981', fontSize: '0.9rem' }}>💰 €{attraction.cost}</span>}
+                      {attraction.cost === 0 && <span style={{ float: 'right', color: '#10b981', fontSize: '0.9rem' }}>✓ FREE</span>}
                     </div>
                     <div style={{ color: '#6b7280', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
                       {attraction.description}
@@ -287,13 +342,13 @@ export const PlannerPage: React.FC<PlannerPageProps> = ({ onNavigate }) => {
                       <div>⭐ {attraction.rating}</div>
                       <div>⏱️ {attraction.duration}min</div>
                       <div>🏷️ {attraction.category.toUpperCase()}</div>
-                      <div>📍 {attraction.cost === 0 ? 'FREE' : 'PAID'}</div>
+                      <div>💵 €{attraction.cost}</div>
                     </div>
                   </div>
                 ))
               ) : (
                 <div style={{ gridColumn: '1/-1', padding: '2rem', textAlign: 'center', color: '#6b7280' }}>
-                  No attractions match your search
+                  No attractions match your filters (Max price: €{maxPrice})
                 </div>
               )}
             </div>
